@@ -134,7 +134,7 @@ services:
         max-file: "2"
     stop_grace_period: 1m
     container_name: uptime-kuma-beta_socket-proxy
-    image: lscr.io/linuxserver/socket-proxy:3.4.9-r0-ls108@sha256:b345bc46664acbabec2086875fa3b2d8cb248a06786dd55806f597055b27b201
+    image: lscr.io/linuxserver/socket-proxy:3.4.9-r0-ls109@sha256:0d164a964d46a6981b97fd82809175f7348720f43db7b54856aebbfbfb3c35f2
     pull_policy: if_not_present
     read_only: true
     tmpfs:

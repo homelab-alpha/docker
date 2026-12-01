@@ -72,7 +72,7 @@ services:
         max-file: "2"
     stop_grace_period: 1m
     container_name: speedtest-tracker-beta
-    image: ghcr.io/alexjustesen/docker-speedtest-tracker:1.15.2@sha256:a33e131ff8952bf7ef4322f43c9d373d37a2985bdd4571b671b3f7f0f662b9cb
+    image: ghcr.io/alexjustesen/docker-speedtest-tracker:1.15.3@sha256:6170d80082f7813b94c35d677caaae9046a34bfeecddc707df613ee7d9a5ae1e
     # image: ghcr.io/alexjustesen/docker-speedtest-tracker:dev-amd64
     pull_policy: if_not_present
     depends_on:

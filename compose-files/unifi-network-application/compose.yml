@@ -38,7 +38,7 @@ services:
         max-file: "2"
     stop_grace_period: 1m
     container_name: unifi-network-application_db
-    image: docker.io/mongo:9.0.8@sha256:b0c835c26e5997413e985000f1013c275377cd9607761c1784d486f6dd620b7f
+    image: docker.io/mongo:9.0.8@sha256:f3ab7aaf2a3e69494655e418eb450569a0bb6a1a913c3dc624245a0000bfaf4b
     pull_policy: if_not_present
     volumes:
       - /docker/unifi-network-application/production/db:/data/db
@@ -98,7 +98,7 @@ services:
         max-file: "2"
     stop_grace_period: 1m
     container_name: unifi-network-application
-    image: ghcr.io/linuxserver/unifi-network-application:10.6.109@sha256:31d2bc6f7df15fd737d7995e3907bf24e106e8b55deae22ad7bdea183c9b2e8b
+    image: ghcr.io/linuxserver/unifi-network-application:10.6.109@sha256:f513921ea25fc33a2a56f28a8d2111aeeba3dac1ab5e4eb72827b8d81351c988
     pull_policy: if_not_present
     depends_on:
       unifi-network-application_db:

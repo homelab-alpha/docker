@@ -19,6 +19,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - feat(security): add pids_limit to every service [6f1a8d3](https://github.com/homelab-alpha/docker/commit/6f1a8d3d814fe7489e16661bfae6d5eadce923a2) by [@homelab-alpha](https://github.com/homelab-alpha)
 - feat(security): read-only root fs for static apps [e38e83d](https://github.com/homelab-alpha/docker/commit/e38e83d74d8df5bd72114810370d4169ece3e4bc) by [@homelab-alpha](https://github.com/homelab-alpha)
 - feat(github): add accessibility checks [c1c0c15](https://github.com/homelab-alpha/docker/commit/c1c0c1535b2d0355708f75a30aa31b4bcbc32743) by [@homelab-alpha](https://github.com/homelab-alpha)
+- feat(ci): add yearly copyright year update [518531c](https://github.com/homelab-alpha/docker/commit/518531c1fe84549e35008fff678409510a9a979c) by [@homelab-alpha](https://github.com/homelab-alpha)
 
 ### Changed
 

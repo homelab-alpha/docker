@@ -38,7 +38,7 @@ services:
         max-file: "2"
     stop_grace_period: 1m
     container_name: mini-qr
-    image: ghcr.io/lyqht/mini-qr:v0.34.0@sha256:ea7cf8a5cd805552a8033ef10e5122b597aabb77b40c01dddc43c26a75eb8e10
+    image: ghcr.io/lyqht/mini-qr:v0.35.0@sha256:249da719bc23d3c69ccb40696b1f4ea9931ac482585f37993296fb4b152dd197
     pull_policy: if_not_present
     read_only: true # Read-only root file system; nginx writes only to the tmpfs paths below.
     tmpfs:

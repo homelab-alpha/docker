@@ -1,4 +1,11 @@
-# GitLeaks ignore
+# Gitleaks ignore list
+#
+# One false positive per line, as the fingerprint that Gitleaks reports:
+#   <path>:<rule>:<line>
+# In Super Linter the path starts with /github/workspace/, for example:
+#   /github/workspace/examples/config.yml:generic-api-key:12
+# Update the line number when the file changes. To allow a whole path or a value
+# without a line number, add an allowlist to .github/linters/.gitleaks.toml.
 
 ## GitHub Workspace
 

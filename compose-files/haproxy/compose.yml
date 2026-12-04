@@ -57,7 +57,7 @@ services:
       # Defines custom DNS servers to set on the container network interface configuration.
       # It can be a single value or a list.
       # Recommended: Quad9 for Malware Blocking, DNSSEC Validation, and Privacy.
-      - 9.9.9.9 # Primary DNS server   (Quad9 - Security & Privacy)
+      - 9.9.9.9 # Primary DNS server (Quad9 - Security & Privacy)
       - 149.112.112.112 # Secondary DNS server (Quad9 - Redundant)
     ports:
       - "80:80/tcp" # HTTP

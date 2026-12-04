@@ -66,7 +66,7 @@ services:
         ipv4_address: 172.20.12.2
     ports:
       - 32400:32400/tcp # HTTP
-      - 5353:5353/udp # older Bonjour/Avahi network discovery (not is use anymore)
+      - 5353:5353/udp # older Bonjour/Avahi network discovery (no longer in use)
       - 8324:8324/tcp # controlling Plex for Roku via Plex Companion
       - 1900:1900/udp # Plex DLNA Server
       - 32469:32469/tcp # Plex DLNA Server

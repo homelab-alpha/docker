@@ -49,9 +49,9 @@ Node.js, Express, and Docker Compose.
 ## Contribution
 
 Contributions to this repository are welcome! If you have a shell script that
-you believe would be valuable to others, feel free to open a pull request. Pleas
-make sure your script is well documented and follows best practices. Read more
-about
+you believe would be valuable to others, feel free to open a pull request.
+Please make sure your script is well documented and follows best practices. Read
+more about
 [contributing to this project](https://github.com/homelab-alpha/docker/blob/main/CONTRIBUTING.md)
 for more information.
 

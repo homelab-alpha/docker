@@ -5,7 +5,7 @@
 #   htpasswd -nbB username 'StrongUniqueUserPassword1234'
 #
 # This will output: username:$2y$05$tK8ahNrufhDMcyrMGELXAONvKZ1ydGvwVxtyiwIO7wJYN50XoYsIG
-# Copy and paste only the Bcrypt-hashed (the part after the colon)
+# Copy only the Bcrypt hash (the part after the colon)
 # into the 'password' field for the corresponding user below.
 
 ---

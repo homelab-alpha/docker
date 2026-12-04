@@ -133,7 +133,7 @@ services:
       unifi-network-application_net:
         ipv4_address: 172.20.19.3
     ports:
-      - "1900:1900/udp" # Required for Make controller discoverable on L2
+      - "1900:1900/udp" # Makes the controller discoverable on L2
       - "3478:3478/udp" # Unifi STUN port
       - "5514:5514/tcp" # Remote syslog port
       - "6789:6789/tcp" # For mobile throughput test

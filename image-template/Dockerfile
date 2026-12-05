@@ -1,4 +1,4 @@
-FROM node:24.23.0@sha256:cc20f01f0ea153efb1ec65804424f45637920784bba93874171d228c386fcb5f
+FROM node:24.23.0@sha256:9a870218441ce75f25e49dff2ab2a8eefd47004b77da810b4b51986adf4cffcc
 
 # Create a new user named 'appuser'
 RUN useradd -ms /bin/bash appuser

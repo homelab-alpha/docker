@@ -38,7 +38,7 @@ services:
         max-file: "2"
     stop_grace_period: 1m
     container_name: haproxy
-    image: docker.io/haproxytech/haproxy-ubuntu:3.5.0@sha256:0df4e1b76ac6ab952d8db07c07d0269c03aedba85197ae1a70a1f9be9e304c2c
+    image: docker.io/haproxytech/haproxy-ubuntu:3.5.0@sha256:a027ddec659871237e3299ff226e60dc11b68ed22417a5b938dda6dd02743a14
     pull_policy: if_not_present
     volumes:
       - /docker/haproxy/production/haproxy.cfg:/usr/local/etc/haproxy/haproxy.cfg

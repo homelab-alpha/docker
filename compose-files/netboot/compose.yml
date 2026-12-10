@@ -38,7 +38,7 @@ services:
         max-file: "2"
     stop_grace_period: 1m
     container_name: netboot
-    image: ghcr.io/netbootxyz/netbootxyz:0.7.6-nbxyz28@sha256:a3af92f8447d4df33e7d18607c968db792a6b2da0db9c2255ceb7f45e01897bd
+    image: ghcr.io/netbootxyz/netbootxyz:0.7.6-nbxyz29@sha256:ecfaeaf347ef75b5e7bc6103a51050e18f6f764c4bb53b15aeff4bf810d8b9d5
     pull_policy: if_not_present
     volumes:
       - /docker/netboot/production/app:/config

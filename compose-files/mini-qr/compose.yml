@@ -80,7 +80,7 @@ services:
         max-file: "2"
     stop_grace_period: 1m
     container_name: mini-qr_nginx
-    image: docker.io/nginx:1.31.10-alpine3.24-perl@sha256:657ad086276f94adb66bfd17d26331abc2170adc68c8feec852ba6e7e85ce60d
+    image: docker.io/nginx:1.31.11-alpine3.24-perl@sha256:9dfe7249fb12ab147faa16ca8feed3cf1d79b50ffe61dfaadbeeb920244363e5
     pull_policy: if_not_present
     read_only: true # Read-only root file system; nginx writes only to the tmpfs paths below.
     tmpfs:

@@ -38,7 +38,7 @@ services:
         max-file: "2"
     stop_grace_period: 1m
     container_name: xen-orchestra
-    image: docker.io/ronivay/xen-orchestra:5.214.2@sha256:966389a8e6e3c66920250fa2cf7dc4c41158e8cc8e0679bad9afc0742c40679e
+    image: docker.io/ronivay/xen-orchestra:5.215.0@sha256:21a182abd9617eb79183e22100efdccd344c9409ba67c19b7feb1021c14eb050
     pull_policy: if_not_present
     volumes:
       # - /docker/xen-orchestra/production/.cert/client-cert.pem:/client-cert.pem

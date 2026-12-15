@@ -21,6 +21,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - feat(github): add accessibility checks [c1c0c15](https://github.com/homelab-alpha/docker/commit/c1c0c1535b2d0355708f75a30aa31b4bcbc32743) by [@homelab-alpha](https://github.com/homelab-alpha)
 - feat(ci): add yearly copyright year update [518531c](https://github.com/homelab-alpha/docker/commit/518531c1fe84549e35008fff678409510a9a979c) by [@homelab-alpha](https://github.com/homelab-alpha)
 - feat(release): add hotfix, coldfix and breaking [e0baccb](https://github.com/homelab-alpha/docker/commit/e0baccb6faced7e5e7fdba5038afd886cc30c09a) by [@homelab-alpha](https://github.com/homelab-alpha)
+- feat(release): post the announcement as a form [ddadfe5](https://github.com/homelab-alpha/docker/commit/ddadfe5020390f37779a0c56ca39763e75a9efd8) by [@homelab-alpha](https://github.com/homelab-alpha)
 
 ### Changed
 

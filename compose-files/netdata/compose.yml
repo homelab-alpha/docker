@@ -38,7 +38,7 @@ services:
         max-file: "2"
     stop_grace_period: 1m
     container_name: netdata
-    image: ghcr.io/netdata/netdata:v2.13.0@sha256:176156c6754770e6157cc87394849a8e3047a13b52f393ff021093866f7f9e5c
+    image: ghcr.io/netdata/netdata:v2.13.1@sha256:e3808ea80418044d58dfa579700b409bb70824043f0db90f2ae9463c352c281b
     pull_policy: if_not_present
     depends_on:
       netdata_socket-proxy:

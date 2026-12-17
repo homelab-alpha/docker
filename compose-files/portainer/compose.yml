@@ -38,7 +38,7 @@ services:
         max-file: "2"
     stop_grace_period: 1m
     container_name: portainer
-    image: docker.io/portainer/portainer-ee:3.2.0@sha256:8d06e3afac5dc980db9bca9386cf80eeea191dd4a199f1d97b6ded5e6a067db1
+    image: docker.io/portainer/portainer-ee:3.2.1@sha256:7892bf18f629c59cd276c0167d57ea17dc67e3a599c7ba1fb0e6c0c74541c9b7
     pull_policy: if_not_present
     volumes:
       - /docker/portainer/production/app:/data

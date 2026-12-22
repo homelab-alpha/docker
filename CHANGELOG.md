@@ -92,6 +92,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - docs: improve code comments [db781d9](https://github.com/homelab-alpha/docker/commit/db781d9404a432f086556110d0986b00425ea047) by [@homelab-alpha](https://github.com/homelab-alpha)
 - chore: sync code comments from blueprint [ba5c923](https://github.com/homelab-alpha/docker/commit/ba5c923e050a7a4cef54d0c9275de5a581ec4cd0) by [@homelab-alpha](https://github.com/homelab-alpha)
 - chore(workflow): sync release and changelog [d3dd691](https://github.com/homelab-alpha/docker/commit/d3dd69108874b9bf96379f4f9979792fd1604c78) by [@homelab-alpha](https://github.com/homelab-alpha)
+- build(node): move dev tooling to Node.js 26 LTS [211ef9f](https://github.com/homelab-alpha/docker/commit/211ef9fa7537514200a23daa874db61183f5502f) by [@homelab-alpha](https://github.com/homelab-alpha)
 
 ### Deprecated
 
@@ -128,6 +129,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - fix(compose): move pids_limit to deploy limits [0f141b4](https://github.com/homelab-alpha/docker/commit/0f141b40b32ecc5b8eaf1f5202ede3521d18a044) by [@homelab-alpha](https://github.com/homelab-alpha)
 - fix(compose): quote deploy pids limits [29b25ad](https://github.com/homelab-alpha/docker/commit/29b25addbd43204f3c37e0edeb378bbb4c586af6) by [@homelab-alpha](https://github.com/homelab-alpha)
 - fix(compose): use integers for deploy pids limits [3d440b0](https://github.com/homelab-alpha/docker/commit/3d440b09e2bf058a4cc1c70d31c565452bef1ffa) by [@homelab-alpha](https://github.com/homelab-alpha)
+- fix(renovate): prevent broken npm lockfiles [cdf5545](https://github.com/homelab-alpha/docker/commit/cdf55452216e2582fd8b669d3e37a5af1d859a07) by [@homelab-alpha](https://github.com/homelab-alpha)
 
 ### Security
 

@@ -190,7 +190,8 @@ docker/
 │   │   ├── .powershell-psscriptanalyzer.psd1   # PowerShell static analysis rules
 │   │   ├── .textlintrc                         # Text/grammar linting configuration
 │   │   ├── .yaml-lint.yml                      # YAML linting rules
-│   │   └── actionlint.yml                      # GitHub Actions workflow linting rules
+│   │   ├── actionlint.yml                      # GitHub Actions workflow linting rules
+│   │   └── zizmor.yml                          # GitHub Actions workflow security rules
 │   ├── policies/                               # Internal policies and documentation
 │   │   ├── ai_contribution_policy.md           # AI contribution policy (ENG-AI-001)
 │   │   ├── github_actions.md                   # Workflow standards (ENG-CI-001)
@@ -329,28 +330,27 @@ Pull requests are linted with `npm run lint` (`.github/scripts/lint.sh`), which
 uses Prettier, textlint, and a merge conflict marker check with the
 configuration files below. Pushes to `main` run
 [Super Linter](https://github.com/super-linter/super-linter), configured through
-`.github/super_linter.env`. The following linters are enabled: Checkov, ENV,
-GitHub Actions (actionlint), Gitleaks, Git merge conflict markers, JSON
-(Prettier), Markdown (Prettier), Natural Language (textlint), Pre-commit,
-Renovate, and YAML (Prettier).
+`.github/super_linter.env`. The following linters are enabled: Bash, Bash Exec,
+Checkov, ENV, GitHub Actions (actionlint and zizmor), Gitleaks, Git merge
+conflict markers, JSON (Prettier), Markdown (Prettier), Natural Language
+(textlint), Pre-commit, Renovate, and YAML (Prettier).
 
 Super Linter reads its configuration files from `.github/linters/`: the rules
-for Checkov, Gitleaks, textlint, actionlint, and PowerShell. The same folder
-holds the rules for markdownlint and yamllint, which only the local pre-commit
-hooks use.
+for Checkov, Gitleaks, textlint, actionlint, zizmor, and PowerShell. The same
+folder holds the rules for markdownlint and yamllint, which only the local
+pre-commit hooks use.
 
 ### Dependency Management
 
 Dependency updates are managed by [Renovate](https://github.com/apps/renovate).
 The configuration in `.github/renovate.json` pins GitHub Actions to commit SHAs
 and npm packages to exact versions, pins container images and pre-commit hooks
-to digests or commit SHAs, opens a pull request for the newest release at once
-but waits until it is 3 days old before it can be merged, and prioritizes
-security updates. Renovate groups updates by kind, and all non-major npm updates
-arrive in one pull request, as do all non-major Docker Compose image updates.
-Nothing is automerged; a maintainer reviews every update. Pull Request
-Automation does not put the pull requests of Renovate back to draft. Renovate
-also keeps a dependency dashboard issue.
+to digests or commit SHAs, opens a pull request for the newest release that is
+at least 3 days old, and prioritizes security updates. Renovate groups updates
+by kind, and all non-major npm updates arrive in one pull request, as do all
+non-major Docker Compose image updates. Nothing is automerged; a maintainer
+reviews every update. Pull Request Automation does not put the pull requests of
+Renovate back to draft. Renovate also keeps a dependency dashboard issue.
 
 ## Policies and Standards
 

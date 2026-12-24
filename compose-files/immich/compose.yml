@@ -92,8 +92,6 @@ services:
     pull_policy: if_not_present
     volumes:
       - /docker/immich/production/redis:/data
-      - /docker/immich/production/redis:/usr/local/etc/redis/redis.conf
-      - /docker/immich/production/redis:/var/lib/redis
     environment:
       PUID: "1000"
       PGID: "1000"

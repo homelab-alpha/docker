@@ -4,7 +4,8 @@ A `bridge` network is a private network on the Docker host. Containers on it get
 an address from its subnet, reach each other by name, and reach the internet
 through the host (IP masquerading). From your LAN, you reach a container only
 through a port that the stack publishes. Every stack in `compose-files/` uses
-its own bridge network.
+its own bridge network, except `adguard-home`, which uses the network of the
+host.
 
 See [Choosing a network driver](./choosing_a_network_driver.md) for a comparison
 with `ipvlan` and `macvlan`.
@@ -159,7 +160,6 @@ Each production stack has its own `/24` subnet, so the networks never overlap:
 | `172.20.11.0/24` | `netboot`                                     | `netboot`                   | `172.20.11.1` |
 | `172.20.12.0/24` | `plex`                                        | `plex`                      | `172.20.12.1` |
 | `172.20.14.0/24` | `cloudbeaver`                                 | `cloudbeaver`               | `172.20.14.1` |
-| `172.20.15.0/24` | `adguard-home`                                | `adguard-home`              | `172.20.15.1` |
 | `172.20.16.0/24` | `mariadb`                                     | `mariadb`                   | `172.20.16.1` |
 | `172.20.17.0/24` | `pi-hole`                                     | `pi-hole`                   | `172.20.17.1` |
 | `172.20.18.0/24` | `portainer-edge-agent`                        | `edge-agent`                | `172.20.18.1` |
@@ -174,7 +174,8 @@ Each production stack has its own `/24` subnet, so the networks never overlap:
 | `172.20.27.0/24` | `harborguard`                                 | `harborguard`               | `172.20.27.1` |
 
 `uptime-kuma` is an exception: it uses `172.19.3.0/24` instead of
-`172.20.3.0/24`. The beta stacks use these addresses:
+`172.20.3.0/24`. `adguard-home` uses the network of the host, so it has no
+subnet. The beta stacks use these addresses:
 
 | Stack                    | Network             | Database      | App           |
 | :----------------------- | :------------------ | :------------ | :------------ |

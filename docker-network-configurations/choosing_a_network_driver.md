@@ -23,8 +23,9 @@ has its own guide with Compose and CLI examples:
 ## Which One to Use
 
 - **Use `bridge`** by default. Every stack in `compose-files/` uses its own
-  user-defined bridge network. The containers are isolated from other stacks,
-  and you reach them through the published ports of the host.
+  user-defined bridge network, except `adguard-home`, which uses the network of
+  the host. The containers are isolated from other stacks, and you reach them
+  through the published ports of the host.
 - **Use `ipvlan`** when a container needs its own IP address in your LAN, but
   your switch, Wi-Fi access point, or virtualization host limits the number of
   MAC addresses per port. All containers share the MAC address of the host.

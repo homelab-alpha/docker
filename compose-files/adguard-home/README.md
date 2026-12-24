@@ -22,6 +22,36 @@ A network-wide DNS server that blocks ads and tracking.
    docker compose up -d
    ```
 
+## Upgrade From an Older Version
+
+> [!CAUTION]
+>
+> Older versions of this stack mounted the volumes on the wrong paths in the
+> container. The settings of AdGuard Home are then only in the container, and
+> are lost when the container is recreated. Copy them to the host before you
+> start the new `compose.yml`.
+
+Stop the container and copy the settings to the host:
+
+```bash
+docker stop adguard-home
+sudo mkdir -p /docker/adguard-home/production/app/{conf,work}
+sudo docker cp adguard-home:/opt/adguardhome/conf/. /docker/adguard-home/production/app/conf/
+sudo docker cp adguard-home:/opt/adguardhome/work/. /docker/adguard-home/production/app/work/
+```
+
+Check that the configuration file is on the host:
+
+```bash
+sudo ls -l /docker/adguard-home/production/app/conf/AdGuardHome.yaml
+```
+
+Then start the stack with the new `compose.yml`:
+
+```bash
+docker compose up -d
+```
+
 ## Default Web Access
 
 Access the AdGuard Home web interface using the following URL:

@@ -35,9 +35,15 @@ Port 8000 is the tunnel server for Edge Agents.
 
 > [!WARNING]
 >
-> Create the administrator account within **5 minutes** after the first start.
-> After that, Portainer stops for security reasons. Restart the container to try
-> again:
+> Create the administrator account within **5 minutes** after the first start. A
+> new installation asks for a setup token, which is in the log of the container:
+>
+> ```bash
+> docker logs portainer 2>&1 | grep setup_token
+> ```
+>
+> After 5 minutes, Portainer stops for security reasons. Restart the container
+> to try again, and use the new token from the log:
 >
 > ```bash
 > docker compose restart

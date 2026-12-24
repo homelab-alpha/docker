@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Breaking Changes
+
+- fix(compose)!: correct adguard-home and immich [f02185b](https://github.com/homelab-alpha/docker/commit/f02185b107bbb3c82ba27387a265e7b4fc9fa3ed) by [@homelab-alpha](https://github.com/homelab-alpha)
+
 ### Added
 
 - Add a brand guide and branding files in `.github/branding/` (logo, icons,
@@ -93,6 +97,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - chore: sync code comments from blueprint [ba5c923](https://github.com/homelab-alpha/docker/commit/ba5c923e050a7a4cef54d0c9275de5a581ec4cd0) by [@homelab-alpha](https://github.com/homelab-alpha)
 - chore(workflow): sync release and changelog [d3dd691](https://github.com/homelab-alpha/docker/commit/d3dd69108874b9bf96379f4f9979792fd1604c78) by [@homelab-alpha](https://github.com/homelab-alpha)
 - build(node): move dev tooling to Node.js 26 LTS [211ef9f](https://github.com/homelab-alpha/docker/commit/211ef9fa7537514200a23daa874db61183f5502f) by [@homelab-alpha](https://github.com/homelab-alpha)
+- docs: sync documentation with the code [b3b64ad](https://github.com/homelab-alpha/docker/commit/b3b64adf9a0d6bedb54aed782585379962818ec0) by [@homelab-alpha](https://github.com/homelab-alpha)
 
 ### Deprecated
 

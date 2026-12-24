@@ -254,8 +254,10 @@ Environment files (`.env`-style) are validated by Super Linter's ENV linter.
 - Group related variables together with a section comment.
 - Never commit actual secrets — use placeholder values or reference a secrets
   manager.
-- The `super_linter.env` file is the only `.env`-style file committed to the
-  repository (explicitly excluded from `.gitignore` via `!super_linter.env`).
+- The only `.env`-style files committed to the repository are `super_linter.env`
+  and the `.env` and `stack.env` files of the stacks in `compose-files/`, which
+  hold example values. `.gitignore` lists them as exceptions (for example
+  `!super_linter.env` and `!compose-files/*/.env`).
 
 ### JSON
 
@@ -271,7 +273,8 @@ JSON is used for Renovate configuration and linter configurations such as
 ### Shell Scripts
 
 Shell scripts are used both inside GitHub Actions workflows and as repository
-tooling (for example, `init.sh`). The same conventions apply in both contexts.
+tooling (for example, `.github/scripts/lint.sh`). The same conventions apply in
+both contexts.
 
 - Use `set -Eeuo pipefail` at the top of every script or script block to ensure
   strict error handling.
@@ -287,10 +290,10 @@ tooling (for example, `init.sh`). The same conventions apply in both contexts.
   annotations.
 - Use `::group::` and `::endgroup::` to group related log output in workflow
   runs.
-- **Portability**: scripts intended to run on contributor machines (such as
-  `init.sh`) must work on both Linux (GNU userland) and macOS (BSD userland).
-  Detect the environment where necessary — for example, GNU `sed` accepts
-  `sed -i 'expr'` while BSD `sed` requires `sed -i '' 'expr'`.
+- **Portability**: scripts intended to run on contributor machines must work on
+  both Linux (GNU userland) and macOS (BSD userland). Detect the environment
+  where necessary — for example, GNU `sed` accepts `sed -i 'expr'` while BSD
+  `sed` requires `sed -i '' 'expr'`.
 - Do not rely on features that require Bash 4+ (for example, `mapfile`,
   associative arrays) in contributor-facing scripts, because macOS still ships
   Bash 3.2 by default. Workflows running on Ubuntu runners may use Bash 4+

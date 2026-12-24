@@ -33,8 +33,9 @@ http://your-ip-address:3008
 
 > [!NOTE]
 >
-> If you have added users in the `users.yml` file, use those credentials
-> instead.
+> Authentication is off by default (`DOZZLE_AUTH_PROVIDER: "none"` in
+> `compose.yml`). To log in with the users in `users.yml`, set it to `simple`
+> and start the stack again.
 
 **Username**: No username is required.
 
@@ -43,4 +44,4 @@ http://your-ip-address:3008
 > [!IMPORTANT]
 >
 > **For security reasons, it is strongly recommended to configure authentication
-> using the `users.yml` file to restrict access.**
+> with `DOZZLE_AUTH_PROVIDER` and the `users.yml` file to restrict access.**

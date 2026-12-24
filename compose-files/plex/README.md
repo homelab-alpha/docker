@@ -15,8 +15,8 @@ A media server for movies, series, and music, linked to your Plex account.
 
 1. Put your media in `/docker/media`. The stack mounts it in the container.
 
-2. Change the values in `.env` (Docker Compose CLI) or `stack.env` (Portainer),
-   at least the passwords.
+2. Set `IP_ADDRESS` in `.env` (Docker Compose CLI) or `stack.env` (Portainer) to
+   the address of your server.
 
 3. Get a claim token from <https://www.plex.tv/claim> and put it in
    `PLEX_CLAIM_TOKEN`. The token expires after a few minutes and is only used on

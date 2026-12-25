@@ -139,11 +139,14 @@ jobs:
           TOTAL: ${{ steps.validate.outputs.total }}
           FAILED: ${{ steps.validate.outputs.failed }}
           WARNED: ${{ steps.validate.outputs.warned }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
           set -Eeuo pipefail
           RESULTS="${RUNNER_TEMP}/compose_results.md"
           {
             echo "## 🐳 Compose Validation"
+            echo ""
+            echo "Execution completed at: $(date -u)"
             echo ""
             echo "- **Status:** ${JOB_STATUS}"
             echo "- **Docker Compose:** ${COMPOSE_VERSION:-unknown}"
@@ -151,6 +154,7 @@ jobs:
             echo "- **Invalid:** ${FAILED:-0}"
             echo "- **With warnings:** ${WARNED:-0}"
             echo "- **Check:** \`docker compose config --quiet\` against the Compose Specification"
+            echo "- **Workflow Run:** [View Details](${RUN_URL})"
             if [ "${TOTAL:-0}" = "0" ]; then
               echo ""
               echo "No Compose files were found in this repository."

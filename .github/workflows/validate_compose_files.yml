@@ -1,7 +1,8 @@
 ---
 name: 🐳 Validate Compose Files
 
-# Checks every Compose file in the repository against the Compose Specification with `docker compose config`.
+# Checks every Compose file in the repository against the Compose Specification with `docker compose config`, on a
+# pull request to main or to a development branch (dev/**) and by hand.
 # The command parses each file, fills in the variables from the `.env` file of its stack, and stops with an error
 # on an unknown key, a wrong type, or a reference to a service, network, or volume that does not exist. A warning
 # (an obsolete key or a variable that is not set) becomes a warning annotation on the file, but does not fail the
@@ -13,6 +14,7 @@ on:
   pull_request:
     branches:
       - main
+      - "dev/**"
 
   workflow_dispatch:
 

@@ -135,6 +135,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - fix(compose): quote deploy pids limits [29b25ad](https://github.com/homelab-alpha/docker/commit/29b25addbd43204f3c37e0edeb378bbb4c586af6) by [@homelab-alpha](https://github.com/homelab-alpha)
 - fix(compose): use integers for deploy pids limits [3d440b0](https://github.com/homelab-alpha/docker/commit/3d440b09e2bf058a4cc1c70d31c565452bef1ffa) by [@homelab-alpha](https://github.com/homelab-alpha)
 - fix(renovate): prevent broken npm lockfiles [cdf5545](https://github.com/homelab-alpha/docker/commit/cdf55452216e2582fd8b669d3e37a5af1d859a07) by [@homelab-alpha](https://github.com/homelab-alpha)
+- fix(workflows): keep PRs open, check dev branches [ef0dee5](https://github.com/homelab-alpha/docker/commit/ef0dee5adc2c979de2b753336e6532e46d9ba6b0) by [@homelab-alpha](https://github.com/homelab-alpha)
+- fix(workflows): repair workflows and docs [72c0c9d](https://github.com/homelab-alpha/docker/commit/72c0c9dbb7931de10ba97bf5c85c1da5f08b67bb) by [@homelab-alpha](https://github.com/homelab-alpha)
 
 ### Security
 

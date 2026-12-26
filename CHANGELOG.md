@@ -98,6 +98,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - chore(workflow): sync release and changelog [d3dd691](https://github.com/homelab-alpha/docker/commit/d3dd69108874b9bf96379f4f9979792fd1604c78) by [@homelab-alpha](https://github.com/homelab-alpha)
 - build(node): move dev tooling to Node.js 26 LTS [211ef9f](https://github.com/homelab-alpha/docker/commit/211ef9fa7537514200a23daa874db61183f5502f) by [@homelab-alpha](https://github.com/homelab-alpha)
 - docs: sync documentation with the code [b3b64ad](https://github.com/homelab-alpha/docker/commit/b3b64adf9a0d6bedb54aed782585379962818ec0) by [@homelab-alpha](https://github.com/homelab-alpha)
+- docs: correct outdated documentation [d1058c9](https://github.com/homelab-alpha/docker/commit/d1058c92f274f5656a268282ecbeaef2e9e1e8fd) by [@homelab-alpha](https://github.com/homelab-alpha)
+- docs: correct the remaining references [db2786b](https://github.com/homelab-alpha/docker/commit/db2786bdd9bbf39a7d97ec1d4590d8d43d941913) by [@homelab-alpha](https://github.com/homelab-alpha)
 
 ### Deprecated
 
@@ -137,9 +139,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - fix(renovate): prevent broken npm lockfiles [cdf5545](https://github.com/homelab-alpha/docker/commit/cdf55452216e2582fd8b669d3e37a5af1d859a07) by [@homelab-alpha](https://github.com/homelab-alpha)
 - fix(workflows): keep PRs open, check dev branches [ef0dee5](https://github.com/homelab-alpha/docker/commit/ef0dee5adc2c979de2b753336e6532e46d9ba6b0) by [@homelab-alpha](https://github.com/homelab-alpha)
 - fix(workflows): repair workflows and docs [72c0c9d](https://github.com/homelab-alpha/docker/commit/72c0c9dbb7931de10ba97bf5c85c1da5f08b67bb) by [@homelab-alpha](https://github.com/homelab-alpha)
+- fix(postgresql): use the data path of version 19 [225e96a](https://github.com/homelab-alpha/docker/commit/225e96abaeed69b58d4fa6b6544ad47811fefc24) by [@homelab-alpha](https://github.com/homelab-alpha)
+- fix(workflows): support pull requests from forks [a8afcd8](https://github.com/homelab-alpha/docker/commit/a8afcd8680fd429330b046089e4c639f5228b6a1) by [@homelab-alpha](https://github.com/homelab-alpha)
 
 ### Security
 
 - Override the transitive dev dependencies `glob` (14.0.3) and `minimatch`
   (11.0.3) to fix Dependabot alerts, which textlint pulls in
 - fix(security): drop Pi-hole password and debug [86180f1](https://github.com/homelab-alpha/docker/commit/86180f1edc2a367a8217e1c54b0e7a299b17daf6) by [@homelab-alpha](https://github.com/homelab-alpha)
+- fix(security): drop host mount of edge agent [9c3aff9](https://github.com/homelab-alpha/docker/commit/9c3aff9de7f14edc44dc873fc47c8f5abd9f8b4d) by [@homelab-alpha](https://github.com/homelab-alpha)

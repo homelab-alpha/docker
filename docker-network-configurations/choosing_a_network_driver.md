@@ -22,10 +22,11 @@ has its own guide with Compose and CLI examples:
 
 ## Which One to Use
 
-- **Use `bridge`** by default. Every stack in `compose-files/` uses its own
-  user-defined bridge network, except `adguard-home`, which uses the network of
-  the host. The containers are isolated from other stacks, and you reach them
-  through the published ports of the host.
+- **Use `bridge`** by default. Every production stack in `compose-files/` has
+  its own user-defined bridge network, except `adguard-home`, which uses the
+  network of the host. A beta stack joins the network of its production stack.
+  The containers are isolated from the stacks on other networks, and you reach
+  them through the published ports of the host.
 - **Use `ipvlan`** when a container needs its own IP address in your LAN, but
   your switch, Wi-Fi access point, or virtualization host limits the number of
   MAC addresses per port. All containers share the MAC address of the host.
@@ -47,10 +48,11 @@ There are two ways to create a network, and both work for every driver:
 
 - **In `compose.yml`**: the `networks:` section of the stack defines the
   network. Docker Compose creates it on `docker compose up` and removes it on
-  `docker compose down`. The stacks in this repository use this way.
+  `docker compose down`. The production stacks in this repository use this way.
 - **With `docker network create`**: you create the network once, outside a
-  stack. A stack then joins it with `external: true`. Use this way when several
-  stacks share one network, or for `ipvlan` and `macvlan` networks, so that a
+  stack. A stack then joins it with `external: true`. A beta stack does the same
+  with the network of its production stack. Use this way when several stacks
+  share one network, or for `ipvlan` and `macvlan` networks, so that a
   `docker compose down` does not remove the network of your LAN.
 
 ## Troubleshooting

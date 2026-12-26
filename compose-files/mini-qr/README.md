@@ -12,8 +12,7 @@ A web app to create and scan QR codes, behind an Nginx proxy.
 >
 > Requires Docker Compose 2.24.0 or later.
 
-1. Copy `nginx-proxy.conf` to `/docker/mini-qr/nginx-proxy.conf`. Docker creates
-   the other directories under `/docker/mini-qr/` on the first start.
+1. Copy `nginx-proxy.conf` to `/docker/mini-qr/nginx-proxy.conf`.
 
 2. Start the stack:
 

@@ -42,7 +42,7 @@ services:
     pull_policy: if_not_present
     volumes:
       - /docker/postgresql/config/postgresql.conf:/etc/postgresql/postgresql.conf
-      - /docker/postgresql/18/production/db:/var/lib/postgresql
+      - /docker/postgresql/19/production/db:/var/lib/postgresql # The major version of the image. Read the README.md before you change it.
     env_file:
       # Compose loads each file that exists and skips a missing one:
       # '.env' for the Docker Compose CLI, 'stack.env' for Portainer.

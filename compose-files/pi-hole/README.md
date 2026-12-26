@@ -29,6 +29,13 @@ http://your-ip-address:3080/admin/login
 
 DNS is published on port 5353 (TCP and UDP).
 
+> [!NOTE]
+>
+> Port 5353/udp is also published by the [Plex](../plex/README.md) stack. When
+> you run both stacks on one host, change the published port in one of the
+> Compose files. You are responsible for checking the ports when you combine
+> stacks.
+
 ## Default Login Credentials
 
 **Username**: No username is required.

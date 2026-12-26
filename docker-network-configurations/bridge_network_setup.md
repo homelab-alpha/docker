@@ -3,9 +3,9 @@
 A `bridge` network is a private network on the Docker host. Containers on it get
 an address from its subnet, reach each other by name, and reach the internet
 through the host (IP masquerading). From your LAN, you reach a container only
-through a port that the stack publishes. Every stack in `compose-files/` uses
-its own bridge network, except `adguard-home`, which uses the network of the
-host.
+through a port that the stack publishes. Every production stack in
+`compose-files/` has its own bridge network, except `adguard-home`, which uses
+the network of the host. A beta stack joins the network of its production stack.
 
 See [Choosing a network driver](./choosing_a_network_driver.md) for a comparison
 with `ipvlan` and `macvlan`.
@@ -193,12 +193,12 @@ To add a stack, pick a free `<n>` (for example `172.20.13.0/24` or
 
 ## Troubleshooting
 
-| Problem                                              | Check                                                                                              |
-| :--------------------------------------------------- | :------------------------------------------------------------------------------------------------- |
-| The service is not reachable from the LAN            | Check `ports` in `compose.yml`, and that no other service uses the host port (`ss -tlnp`).         |
-| The container has no internet access                 | Check `internal: false` and `enable_ip_masquerade: "true"`, and that the host has internet access. |
-| Two stacks cannot reach each other                   | Each stack has its own network. Connect both to a shared external network, or publish a port.      |
-| `Pool overlaps with other one on this address space` | Pick another subnet from the IP plan.                                                              |
+| Problem                                              | Check                                                                                                    |
+| :--------------------------------------------------- | :------------------------------------------------------------------------------------------------------- |
+| The service is not reachable from the LAN            | Check `ports` in `compose.yml`, and that no other service uses the host port (`ss -tlnp`).               |
+| The container has no internet access                 | Check `internal: false` and `enable_ip_masquerade: "true"`, and that the host has internet access.       |
+| Two stacks cannot reach each other                   | Each production stack has its own network. Connect both to a shared external network, or publish a port. |
+| `Pool overlaps with other one on this address space` | Pick another subnet from the IP plan.                                                                    |
 
 See also the
 [troubleshooting section](./choosing_a_network_driver.md#troubleshooting) of the

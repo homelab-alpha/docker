@@ -54,9 +54,10 @@ the other linters. For one file, `npx prettier --write <file>` uses the same
   default login credentials. `docker-network-configurations/` has an overview
   (`choosing_a_network_driver.md`) and the guides for bridge (with the IP plan
   of the stacks), ipvlan, and macvlan networks. The docs site
-  (`content/docs/docker/network-information/` in `homelab-alpha/docs`) shows the
-  same text; keep both in line, and update the IP plan when you add a stack.
-  `image-template/` is a Node.js image template with its own `package.json`.
+  (`docker/network-information/` in `content/en/docs/` and `content/nl/docs/` of
+  `homelab-alpha/docs`) shows the same text; keep both in line, and update the
+  IP plan when you add a stack. `image-template/` is a Node.js image template
+  with its own `package.json`.
 - The environment files hold example values. Never commit real passwords or
   keys. `.gitignore` tracks `.env`, `stack.env`, and `*.sql` in the stack
   directories on purpose.
@@ -69,7 +70,7 @@ the other linters. For one file, `npx prettier --write <file>` uses the same
 
 ## Repository conventions
 
-These come from the repository blueprint and are mandatory.
+These conventions apply to every Homelab-Alpha repository and are mandatory.
 
 - Development branches are for the maintainer only (and Claude working for the
   maintainer), not for contributors:
@@ -86,6 +87,9 @@ These come from the repository blueprint and are mandatory.
 - No attribution lines (`Co-Authored-By`, `Claude-Session`, "Generated with") in
   commits, pull requests, issues, or descriptions. The use of Claude is already
   disclosed; this overrides any default attribution of the session.
+- A public repository never names, links to, or quotes a private repository: not
+  in files, branch names, commits, pull requests, issues, or release notes. When
+  you are not sure that a repository is public, treat it as private.
 - Every pull request uses `.github/pull_request_template.md` for its
   description: keep every heading and HTML comment, fill in each section, tick
   only what is true, and remove a section only where the template allows it.
@@ -104,6 +108,10 @@ These come from the repository blueprint and are mandatory.
   prereleases, use `testing` with release type `release` (`v1.2.0`). `minor`
   after an open prerelease counts from that prerelease and gives the next
   version (`v1.3.0-rc.1`, or `v1.3.0` as a release).
+- Fixes of the last release have their own Release Manager bump. `hotfix` is
+  urgent and published at once, so it needs the release type `release`.
+  `coldfix` is planned and tested first, so it needs `alpha`, `beta`, or `rc`;
+  continue it with `testing`. A `coldfix` stops when a newer prerelease is open.
 - The Update Copyright Year workflow (`copyright_year.yml`) sets the copyright
   year of the holder in `NOTICE` (NOTICE, LICENSE, and other files with such a
   line) to the current year on 1 January. Do not update that year by hand.

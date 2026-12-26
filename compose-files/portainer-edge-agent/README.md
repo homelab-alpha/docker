@@ -32,6 +32,14 @@ Connects this Docker host to a Portainer server as an Edge environment.
 The Edge Agent has no web interface. It connects to your Portainer server, where
 the environment shows up once the agent is running.
 
+> [!NOTE]
+>
+> The file system of the host is not mounted in the agent, so the host
+> management features of Portainer, such as browsing the host files, do not
+> work. If you need them, add `/:/host:ro` to `volumes` in `compose.yml`. The
+> agent can then read every file on the host directly, including passwords and
+> keys.
+
 ## Default Login Credentials
 
 The agent has no login. It authenticates with `PORTAINER_AGENT_ID` and

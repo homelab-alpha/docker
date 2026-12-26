@@ -36,3 +36,10 @@ http://your-ip-address:19999
 > [!IMPORTANT]
 >
 > **The local dashboard has no login. Do not expose it outside your network.**
+
+> [!NOTE]
+>
+> It is wise to put the dashboard behind a reverse proxy with a login, for
+> example [Nginx Proxy Manager](../nginx-proxy-manager/README.md) with an access
+> list. The published port stays reachable without the proxy: block it in your
+> firewall, or publish it only on an address that the proxy can reach.

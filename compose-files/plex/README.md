@@ -36,6 +36,13 @@ Access the Plex Media Server web interface using the following URL:
 http://your-ip-address:32400/web
 ```
 
+> [!NOTE]
+>
+> Port 5353/udp is also published by the [Pi-hole](../pi-hole/README.md) stack.
+> When you run both stacks on one host, change the published port in one of the
+> Compose files. You are responsible for checking the ports when you combine
+> stacks.
+
 ## Default Login Credentials
 
 Sign in with your Plex account. The claim token links the server to that account

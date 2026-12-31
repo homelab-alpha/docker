@@ -141,6 +141,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - fix(workflows): repair workflows and docs [72c0c9d](https://github.com/homelab-alpha/docker/commit/72c0c9dbb7931de10ba97bf5c85c1da5f08b67bb) by [@homelab-alpha](https://github.com/homelab-alpha)
 - fix(postgresql): use the data path of version 19 [225e96a](https://github.com/homelab-alpha/docker/commit/225e96abaeed69b58d4fa6b6544ad47811fefc24) by [@homelab-alpha](https://github.com/homelab-alpha)
 - fix(workflows): support pull requests from forks [a8afcd8](https://github.com/homelab-alpha/docker/commit/a8afcd8680fd429330b046089e4c639f5228b6a1) by [@homelab-alpha](https://github.com/homelab-alpha)
+- fix(deps): update js-yaml and Renovate config [7dd0540](https://github.com/homelab-alpha/docker/commit/7dd0540713b81bd884b900b56e6b3d8f2e63db82) by [@homelab-alpha](https://github.com/homelab-alpha)
 
 ### Security
 

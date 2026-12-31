@@ -38,7 +38,7 @@ services:
         max-file: "2"
     stop_grace_period: 1m
     container_name: netdata
-    image: ghcr.io/netdata/netdata:v2.13.1@sha256:e3808ea80418044d58dfa579700b409bb70824043f0db90f2ae9463c352c281b
+    image: ghcr.io/netdata/netdata:v2.13.2@sha256:5ddd66e10499d42e7edca440707c12b21e5c1ff3ab43d7c42845166c321130c7
     pull_policy: if_not_present
     depends_on:
       netdata_socket-proxy:
@@ -98,7 +98,7 @@ services:
         max-file: "2"
     stop_grace_period: 1m
     container_name: netdata_socket-proxy
-    image: lscr.io/linuxserver/socket-proxy:3.4.10-r0-ls110@sha256:3089d0e7650e5dc15c1188c4a76424c6b940a99d3023cc1454c975d329e7cccd
+    image: lscr.io/linuxserver/socket-proxy:3.4.11-r0-ls111@sha256:82cd81286ce9b7378d33ed21163fab119dbd36682d165a9e6eff4355ab5fde59
     pull_policy: if_not_present
     read_only: true
     tmpfs:

@@ -89,7 +89,7 @@ services:
         max-file: "2"
     stop_grace_period: 1m
     container_name: uptime-kuma
-    image: ghcr.io/louislam/uptime-kuma:2.5.13-slim@sha256:4028be66c425621731407e992343d486f7b74e4e28956de032ce85552285beaa
+    image: ghcr.io/louislam/uptime-kuma:2.5.14-slim@sha256:6ac8eceb49528f1497052c4e019aa73723e0b2da45e4f56f67c7a68f94836a65
     pull_policy: if_not_present
     depends_on:
       uptime-kuma_db:
@@ -151,7 +151,7 @@ services:
         max-file: "2"
     stop_grace_period: 1m
     container_name: uptime-kuma_socket-proxy
-    image: lscr.io/linuxserver/socket-proxy:3.4.10-r0-ls110@sha256:3089d0e7650e5dc15c1188c4a76424c6b940a99d3023cc1454c975d329e7cccd
+    image: lscr.io/linuxserver/socket-proxy:3.4.11-r0-ls111@sha256:82cd81286ce9b7378d33ed21163fab119dbd36682d165a9e6eff4355ab5fde59
     pull_policy: if_not_present
     read_only: true
     tmpfs:
